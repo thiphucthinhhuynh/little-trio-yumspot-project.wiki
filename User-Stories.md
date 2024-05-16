@@ -1,18 +1,16 @@
-## Users
-
-### Sign Up
+## Users (Sign Up)
 
 -   As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign up form that can be accessed on the top right of any page.
     -   When I am on the <route> page, I want to be able to enter my first name, last name, email, username, and perferred password. Upon successful completetion, I want to be redirected to the home page as a logged in user.
     -   When I enter invalid data on the sign up form, I want the page to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password) so that I can try again without needing to refill the already valid data.
 
-### Log In
+## Users (Log In)
 
 -   As a registered and unauthorized user, I want to be be able to log in to the website via a login form that can be accessed on the top right of any page.
     -   When I am on the <route> page, I want to be able to enter my email or username and password. Upon successful completion, I want to be redirected to the home page as an authorized user.
     -   When I enter invalid data on the login form, I want the page to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password) so that I can try again without needing to refill the already valid data.
 
-### Log Out
+## Users (Log Out)
 
 -   As a logged in user, I want to be able to log out of the website via a log out button that can be accessed on the top right of any page.
     -   Upon successfully logging out, I want to be redirected to the home page as an unauthorized user.
