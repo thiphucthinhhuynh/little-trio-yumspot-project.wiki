@@ -21,6 +21,8 @@
 
     -   I want to be able to click on any buisness to direct me to the respective business details page where I will be able to see details, images, and reviews.
 
+## Business Management (Create)
+
 -   As a logged in user, I want to be able to create a business via a create a business button that can be accessed on the top right of any page.
     -   When I am on the <route> page, I want to be able to enter the name of the business, address, city, state, country, postal code, latitude, longitude, category, phone number, website, description, and price. Upon successful completion, I want to be redirected to the business details page of the newly created business.
     -   When I enter invalid data on the create a business form, I want the page to inform me of the validations I failed to pass and repopulate the form with my valid entries so that I can try again without needing to refill the already valid data.
