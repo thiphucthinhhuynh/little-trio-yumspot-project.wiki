@@ -17,7 +17,7 @@
 
 ## Businesses
 
--   As any user (regardless of being logged in), I want to be able to see the 10(?) most recent businesses on the home page.
+-   As any user (regardless of being logged in), I want to be able to see the most recent businesses on the home page.
 
     -   I want to be able to click on any buisness to direct me to the respective business details page where I will be able to see details, images, and reviews.
 
